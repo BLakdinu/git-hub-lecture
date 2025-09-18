@@ -1,0 +1,11 @@
+hi mate!!!
+Welcome to learn about Github
+This is a test line for git confilct: main branch
+
+<<<<<<<<<<<<<<<<<<<<HEAD
+Hi mate this is frpom main branch
+Have added new modifications
+============
+Hi amte this is test !!!!
+the testing line from tesr branch
+>>>>>>>>>>>>>>>>>>>test<<<<<<<<<<<<<<<<
